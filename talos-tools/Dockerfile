@@ -1,6 +1,6 @@
 FROM alpine:3.24@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6
 # renovate: datasource=github-releases depName=siderolabs/talos extractVersion=^v(?<version>.*)$
-ARG TALOSCTL_VERSION=1.14.1
+ARG TALOSCTL_VERSION=1.15.0
 # renovate: datasource=github-releases depName=kubernetes/kubernetes extractVersion=^v(?<version>.*)$
 ARG KUBECTL_VERSION=1.37.0
 # renovate: datasource=github-releases depName=jqlang/jq extractVersion=^jq-(?<version>.*)$
